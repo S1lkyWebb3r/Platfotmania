@@ -812,7 +812,7 @@ function chooseLevel() {
         currentLevel = 19.25;
       } else if (currentLevel === 19.25) {
         currentLevel = 19.5;
-        gravity = 0.4;
+        gravity = 0.2;
       } else if (currentLevel === 19.5) {
         currentLevel = 19.75;
       } else if (currentLevel === 19.75) {
@@ -1245,7 +1245,7 @@ if (!onPlatform && coyoteTimer > 0) coyoteTimer--;
       } else if (currentLevel === 19.25) {
         currentLevel = 19.5;
       } else if (currentLevel === 19.5) {
-        gravity = 0.4;
+        gravity = 0.2;
         currentLevel = 19.75;
       } else if (currentLevel === 19.75) {
         currentLevel = 20;
