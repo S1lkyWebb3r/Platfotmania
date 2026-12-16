@@ -386,7 +386,9 @@ const level1925Platforms = [
 
 const level195Platforms = [
  { x: 0, y: 550, sizeWidth: 70, sizeHeight: 50, name: "p1" },
- { x: 0, y: 0, sizeWidth: 600, sizeHeight: 10, name: "r1" }, //change later
+ { x: 0, y: 0, sizeWidth: 540, sizeHeight: 10, name: "r1" }, //change later
+ { x: 540, y: 0, sizeWidth: 10, sizeHeight: 60, name: "p2" },
+ { x: 540, y: 60, sizeWidth: 60, sizeHeight: 10, name: "p3" },
 ];
 
 const level1975Platforms = [
@@ -573,9 +575,11 @@ let objects = [
   {x: 250, y: 450, sizeWidth: 20, sizeHeight: 20, type:  "exit", color: "mediumspringgreen", level: 19.5},
   {x: 295, y: 300, sizeWidth: 10, sizeHeight: 300, type: "enemy", color: "red", level: 19.5},
   {x: 120, y: 0, sizeWidth: 10, sizeHeight: 600, type: "enemy", color: "red", level: 19.5},
-  {x: 0, y: 480, sizeWidth: 100, sizeHeight: 10, type: "enemy", color: "red", level: 19.5},
+  {x: 0, y: 480, sizeWidth: 90, sizeHeight: 10, type: "enemy", color: "red", level: 19.5},
   {x: 70, y: 480, sizeWidth: 10, sizeHeight: 130, type: "enemy", color: "red", level: 19.5},
   {x: 295, y: 300, sizeWidth: 100, sizeHeight: 10, type: "enemy", color: "red", level: 19.5},
+  {x: 310, y: 500, sizeWidth: 20, sizeHeight: 20, type:  "teleporter", color: "mediumblue", level: 19.5, landX: 150, landY: 10},
+  {x: 150, y: 10, sizeWidth: 20, sizeHeight: 20, type:  "exit", color: "mediumblue", level: 19.5},
 ];
 
 // Keys pressed
