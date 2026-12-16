@@ -559,10 +559,10 @@ let objects = [
   {x: 305, y: 430, sizeWidth: 10, sizeHeight: 10, type:  "checkpoint", color: "green", level: 19.25, spawnX: 305, spawnY: 430},
   {x: 65, y: 195, sizeWidth: 10, sizeHeight: 10, type:  "checkpoint", color: "green", level: 19.25, spawnX: 55, spawnY: 195},
   {x: 420, y: 55, sizeWidth: 10, sizeHeight: 10, type:  "checkpoint", color: "green", level: 19.25, spawnX: 420, spawnY: 55},
-  {spawnX: 125, spawnY: 425, x: 125, y: 425, speedX: 1, speedY: -1, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
-  {spawnX: 125, spawnY: 125, x: 125, y: 125, speedX: 1, speedY: 1, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
-  {spawnX: 425, spawnY: 125, x: 425, y: 125, speedX: -1, speedY: 1, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
-  {spawnX: 425, spawnY: 425, x: 425, y: 425, speedX: -1, speedY: -1, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
+  {spawnX: 125, spawnY: 425, x: 125, y: 425, speedX: 1.5, speedY: -1.5, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
+  {spawnX: 125, spawnY: 125, x: 125, y: 125, speedX: 1.5, speedY: 1.5, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
+  {spawnX: 425, spawnY: 125, x: 425, y: 125, speedX: -1.5, speedY: 1.5, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
+  {spawnX: 425, spawnY: 425, x: 425, y: 425, speedX: -1.5, speedY: -1.5, interval: 300, inInterval: 300, sizeWidth: 50, sizeHeight: 50, type: "mEnemy", color: "red", level: 19.25, dir: 1, inDir: 1, tick: 0},
 
   //Level 19.5 
   {x: 0, y: 530, sizeWidth: 20, sizeHeight: 20, type:  "teleporter", color: "orange", level: 19.5, landX: 0, landY: 10},
