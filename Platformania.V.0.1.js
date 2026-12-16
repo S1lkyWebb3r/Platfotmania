@@ -812,6 +812,7 @@ function chooseLevel() {
         currentLevel = 19.25;
       } else if (currentLevel === 19.25) {
         currentLevel = 19.5;
+        gravity = 0.4;
       } else if (currentLevel === 19.5) {
         currentLevel = 19.75;
       } else if (currentLevel === 19.75) {
