@@ -65,7 +65,7 @@ let rainbowObtained = localStorage.getItem("rainbowObtained") === "true";
 let rainbowMode = false;
 const moveSpeed = 5;
 const jumpStrength = 15;
-const gravity = 0.8;
+let gravity = 0.8;
 let airBorne = false;
 let onPlatform = false;
 let coyoteTimer = 0;      // Counts down after falling
@@ -829,6 +829,7 @@ function chooseLevel() {
 
     if (currentLevel > 20){ 
       currentLevel = 1;
+      gravity = 0.8;
       SpawnX = 50;
       spawnY = 500;
       pX = spawnX;
@@ -1243,6 +1244,7 @@ if (!onPlatform && coyoteTimer > 0) coyoteTimer--;
       } else if (currentLevel === 19.25) {
         currentLevel = 19.5;
       } else if (currentLevel === 19.5) {
+        gravity = 0.4;
         currentLevel = 19.75;
       } else if (currentLevel === 19.75) {
         currentLevel = 20;
@@ -1253,6 +1255,7 @@ if (!onPlatform && coyoteTimer > 0) coyoteTimer--;
       } else {
         currentLevel++;
       }
+      gravity = 0.8;
       spawnX = 50;
       spawnY = 500;
       pX = spawnX;
