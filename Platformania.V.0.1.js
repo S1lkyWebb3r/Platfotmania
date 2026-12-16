@@ -578,8 +578,8 @@ let objects = [
   {x: 0, y: 480, sizeWidth: 90, sizeHeight: 10, type: "enemy", color: "red", level: 19.5},
   {x: 70, y: 480, sizeWidth: 10, sizeHeight: 130, type: "enemy", color: "red", level: 19.5},
   {x: 295, y: 300, sizeWidth: 100, sizeHeight: 10, type: "enemy", color: "red", level: 19.5},
-  {x: 310, y: 500, sizeWidth: 20, sizeHeight: 20, type:  "teleporter", color: "mediumblue", level: 19.5, landX: 150, landY: 10},
-  {x: 150, y: 10, sizeWidth: 20, sizeHeight: 20, type:  "exit", color: "mediumblue", level: 19.5},
+  {x: 310, y: 500, sizeWidth: 20, sizeHeight: 20, type:  "teleporter", color: "mediumblue", level: 19.5, landX: 560, landY: 40},
+  {x: 560, y: 40, sizeWidth: 20, sizeHeight: 20, type:  "exit", color: "mediumblue", level: 19.5},
 ];
 
 // Keys pressed
